@@ -19,16 +19,6 @@ I'm an engineer passionate about **continuous learning, engineering, emerging te
 
 ---
 
-### 🔭 What I'm Working On
-
-- 🤖 Exploring and building AI-powered applications and intelligent agents.
-- 📊 Analyzing data and transforming information into meaningful insights.
-- 💡 Developing innovative digital solutions to real-world challenges.
-- ⚙️ Exploring automation, optimization, and intelligent workflows.
-- 🚀 Turning creative ideas into practical projects.
-
----
-
 ### 💻 Technical Skills, Tools & Software
 
 **👩‍💻 Programming Languages & Development**
@@ -96,7 +86,7 @@ I'm always excited to connect with curious minds, exchange knowledge, explore ne
 
 - 📧 **Email:** fzahraltt@proton.me
 - 📍 **Location:** Algeria 🇩🇿
-- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/)
+- 💼 **LinkedIn:** [Connect with me]([https://www.linkedin.com/](https://www.linkedin.com/in/fatma-zohra-l-ba297844a?utm_source=share_via&utm_content=profile&utm_medium=member_ios))
 
 ---
 
