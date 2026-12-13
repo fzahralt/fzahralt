@@ -71,12 +71,13 @@ I'm an engineer passionate about **continuous learning, engineering, emerging te
 - Workflow Management
 - Process Optimization
 
-**🛠️ Automation, Design & Collaboration**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+**🛠️ Automation & Design**
+
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/Make-6D3BEF?style=for-the-badge&logo=make&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
+
 
 ---
 
@@ -86,7 +87,7 @@ I'm always excited to connect with curious minds, exchange knowledge, explore ne
 
 - 📧 **Email:** fzahraltt@proton.me
 - 📍 **Location:** Algeria 🇩🇿
-- 💼 **LinkedIn:** [Connect with me]([https://www.linkedin.com/](https://www.linkedin.com/in/fatma-zohra-l-ba297844a?utm_source=share_via&utm_content=profile&utm_medium=member_ios))
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/fatma-zohra-l-ba297844a?utm_source=share_via&utm_content=profile&utm_medium=member_ios))
 
 ---
 
